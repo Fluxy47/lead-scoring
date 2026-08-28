@@ -62,7 +62,8 @@ The first full pipeline hit ~0.95 AUC — which was the signal something was wro
 
 ## Try it live
 
-The scoring API is live: **[fluxy477-lead-scoring-api.hf.space/docs](https://fluxy477-lead-scoring-api.hf.space/docs)** — interactive Swagger UI, hit `/predict/single`, `/predict/batch`, or `/predict/csv` directly.
+* **Interactive Dashboard:** [lead-scoring-dashboard.streamlit.app](https://lead-scoring-dashboard.streamlit.app/) — Explore live predictions, adjust parameters, and view score distributions.
+* **Scoring API & Swagger Docs:** [fluxy477-lead-scoring-api.hf.space/docs](https://fluxy477-lead-scoring-api.hf.space/docs) — Test endpoints directly (`/predict/single`, `/predict/batch`, or `/predict/csv`).
 
 ## Current status & next steps
 
