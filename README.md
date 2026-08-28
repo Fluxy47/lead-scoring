@@ -65,9 +65,6 @@ The first full pipeline hit ~0.95 AUC — which was the signal something was wro
 * **Interactive Dashboard:** [lead-scoring-dashboard.streamlit.app](https://lead-scoring-dashboard.streamlit.app/) — Explore live predictions, adjust parameters, and view score distributions.
 * **Scoring API & Swagger Docs:** [fluxy477-lead-scoring-api.hf.space/docs](https://fluxy477-lead-scoring-api.hf.space/docs) — Test endpoints directly (`/predict/single`, `/predict/batch`, or `/predict/csv`).
 
-## Current status & next steps
-
+## Current status
+Check the handoff documentation to know how to read a score, retraining cadence (known limitations above)
 Modeling and API deployment are done and live. The Streamlit dashboard is built (batch scoring, metric cards, single-lead form) and working locally; next steps are:
-
-1. Deploy the dashboard to Streamlit Community Cloud
-2. Write client-facing handoff documentation (how to read a score, retraining cadence, known limitations above)
