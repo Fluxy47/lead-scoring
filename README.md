@@ -67,4 +67,4 @@ The first full pipeline hit ~0.95 AUC — which was the signal something was wro
 
 ## Current status
 Check the handoff documentation to know how to read a score, retraining cadence (known limitations above)
-Modeling and API deployment are done and live. The Streamlit dashboard is built (batch scoring, metric cards, single-lead form) and working locally; next steps are:
+Modeling and API deployment are done and live.
