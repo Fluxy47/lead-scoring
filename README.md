@@ -2,6 +2,11 @@
 
 **Lead scoring pipeline that turns raw, leaky CRM data into a live, API-served conversion probability — cutting wasted sales calls by over a third.**
 
+## Try it live
+
+* **Interactive Dashboard:** [lead-scoring-dashboard.streamlit.app](https://lead-scoring-dashboard.streamlit.app/) — Explore live predictions, adjust parameters, and view score distributions.
+* **Scoring API & Swagger Docs:** [fluxy477-lead-scoring-api.hf.space/docs](https://fluxy477-lead-scoring-api.hf.space/docs) — Test endpoints directly (`/predict/single`, `/predict/batch`, or `/predict/csv`).
+
 ## What this project does
 
 Sales teams calling every inbound lead waste most of their effort on people who were never going to convert. This project takes a raw 9,240-row CRM export (37 messy, partially mislabeled fields) and builds a full pipeline — cleaning, leakage-audited feature engineering, model selection, and hyperparameter tuning — that outputs a conversion probability per lead. The final LightGBM model is deployed as a live FastAPI service with model weights hosted on Hugging Face Hub, plus a Streamlit dashboard for batch scoring and single-lead lookups. It's built to be handed to a sales team, not just benchmarked in a notebook.
@@ -59,11 +64,6 @@ The first full pipeline hit ~0.95 AUC — which was the signal something was wro
 - **Serving:** FastAPI, Hugging Face Hub (model storage)
 - **Dashboard:** Streamlit, Plotly
 - **Testing:** pytest (19 passing tests)
-
-## Try it live
-
-* **Interactive Dashboard:** [lead-scoring-dashboard.streamlit.app](https://lead-scoring-dashboard.streamlit.app/) — Explore live predictions, adjust parameters, and view score distributions.
-* **Scoring API & Swagger Docs:** [fluxy477-lead-scoring-api.hf.space/docs](https://fluxy477-lead-scoring-api.hf.space/docs) — Test endpoints directly (`/predict/single`, `/predict/batch`, or `/predict/csv`).
 
 ## Current status
 Check the handoff documentation to know how to read a score, retraining cadence (known limitations above)
