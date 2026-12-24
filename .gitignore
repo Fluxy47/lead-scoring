@@ -8,3 +8,5 @@ venv/
 data/raw/
 *.csv
 *.parquet
+!data/Lead Scoring.csv
+.pytest_cache/
